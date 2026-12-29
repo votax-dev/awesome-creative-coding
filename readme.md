@@ -18,6 +18,7 @@ _Please read the [contribution guidelines](contributing.md) before contributing.
   - [Visual Programming Languages](#visual-programming-languages)
   - [Sound Programming Languages](#sound-programming-languages)
   - [Web Programming • Libraries](#web-programming--libraries)
+  - [FluxFX](https://github.com/votax-dev/fluxfx) - Declarative WebGL2 shader and interactive DOM physics library (`data-fx` HTML     attributes, `2.38 KB` gzipped lazy loader, MIT).
   - [Projection Mapping • VJing](#projection-mapping--vjing)
   - [Online](#online)
   - [Hardware](#hardware)
